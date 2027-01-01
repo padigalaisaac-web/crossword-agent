@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##FLEMING",
+    "######F##",
+    "##GUPTA#G",
+    "#M####N#I",
+    "PARKINSON",
+    "#D######T",
+    "#RABADA#Y",
+    "#I#######",
+    "#DEBUT###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "FLEMING",
+      "clue": "Cricket coach learning a lot from Harry Brook",
+      "topic": "sports",
+      "source": {
+        "title": "Fleming 'learning a lot' from 'different' Brook",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "IFANS",
+      "clue": "Rhys starring in hospital neurology romcom",
+      "topic": "entertainment",
+      "source": {
+        "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "GUPTA",
+      "clue": "Sanjeev whose steel empire is now collapsing",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sanjeev Gupta was once seen as steel’s saviour. Now his empire is collapsing",
+        "url": "https://www.theguardian.com/business/2026/dec/29/sanjeev-gupta-steel-saviour-empire-collapsing",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "GINTY",
+      "clue": "Cian writing about Ireland's rural housing crisis",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Ireland, we desperately need more homes. But we don’t need them dotted across the countryside | Cian Ginty",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/29/ireland-build-rural-houses-housing-crisis-homes",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "MADRID",
+      "clue": "Boring city featured in post-underground music headline",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Madrid, you’re boring me to death’: the gloriously strange soundtrack of Spain’s post-Franco underground",
+        "url": "https://www.theguardian.com/music/2026/dec/29/madrid-youre-boring-me-to-death-the-gloriously-strange-soundtrack-of-spains-post-franco-underground",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PARKINSON",
+      "clue": "Neurological disease featured in a romcom review",
+      "topic": "entertainment",
+      "source": {
+        "title": "Onwards and Sideways review – Rhys Ifans and Laura Linney have a real spark in this Parkinson’s romcom",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/onwards-and-sideways-review-rhys-ifans-laura-linney-parkinsons-romcom",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "RABADA",
+      "clue": "Threatening bowler facing aggressive batting",
+      "topic": "sports",
+      "source": {
+        "title": "Fleming 'learning a lot' from 'different' Brook",
+        "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "DEBUT",
+      "clue": "Driver Arvid Lindblad's first F1 season launch moment",
+      "topic": "sports",
+      "source": {
+        "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "7A",
+          "guess": "RABADA"
+        },
+        {
+          "word": "6A",
+          "guess": "PARKINSON"
+        },
+        {
+          "word": "2D",
+          "guess": "IFANS"
+        },
+        {
+          "word": "3A",
+          "guess": "GUPTA"
+        },
+        {
+          "word": "8A",
+          "guess": "MELBW"
+        },
+        {
+          "word": "5D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "4D",
+          "guess": "GINTY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IFANS"
+        },
+        {
+          "word": "5D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "3A",
+          "guess": "GUPTA"
+        },
+        {
+          "word": "6A",
+          "guess": "PARKINSON"
+        },
+        {
+          "word": "1A",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "8A",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GUPTA"
+        },
+        {
+          "word": "2D",
+          "guess": "IFANS"
+        },
+        {
+          "word": "6A",
+          "guess": "PARKINSON"
+        },
+        {
+          "word": "4D",
+          "guess": "GINTY"
+        },
+        {
+          "word": "1A",
+          "guess": "FLEMING"
+        },
+        {
+          "word": "5D",
+          "guess": "MADRID"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

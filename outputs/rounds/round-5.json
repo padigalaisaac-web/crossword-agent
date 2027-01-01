@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-28",
+  "grid": [
+    "MARMOUSH#",
+    "######P#W",
+    "######I#A",
+    "LITIGANTS",
+    "E#####N#S",
+    "S##S##I#A",
+    "TUPAC#N#I",
+    "A##W##G#L",
+    "T#LEO####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "MARMOUSH",
+      "clue": "Forward who scored once in sixteen games after joining Tottenham",
+      "topic": "sports",
+      "source": {
+        "title": "'Player farming' and loyalty bonuses - inside football's loan market",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "SPINNING",
+      "clue": "Unique South African motorsport involving souped-up cars and smoke",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+        "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "WASSAIL",
+      "clue": "Boisterous English winter ceremony featuring cider and flintlocks",
+      "topic": "other",
+      "source": {
+        "title": "Cider, fire and Morris dancing: the boisterous world of England’s winter Wassail ceremonies",
+        "url": "https://www.theguardian.com/travel/2026/dec/28/england-winter-wassail-ceremonies-cider-smoke-morris-dancing",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LITIGANTS",
+      "clue": "Millions of people facing a lifetime of waiting in Indian courts",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Indian courts have more than 50 million pending cases - can AI help?",
+        "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "LESTAT",
+      "clue": "Glam-rock vamp in Anne Rice's vampire adaptation",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I carry with me an immortal erection!’ The best TV you never watched in 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/the-best-tv-you-never-watched-in-2026",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "SAWE",
+      "clue": "Sabastian who won the marathon 11 seconds ahead of history",
+      "topic": "sports",
+      "source": {
+        "title": "The athlete who made history 11 seconds too late",
+        "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TUPAC",
+      "clue": "Late rapper featuring posthumously in a Japanese crime game",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The 10 most anticipated video games of 2027",
+        "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "LEO",
+      "clue": "Celestial lion hosting Jupiter, Mars, and Regulus",
+      "topic": "other",
+      "source": {
+        "title": "Starwatch: Jupiter and Mars flank bright star Regulus",
+        "url": "https://www.theguardian.com/science/2026/dec/28/starwatch-jupiter-mars-star-regulus",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SAWAE"
+        },
+        {
+          "word": "1A",
+          "guess": "MARMOUSH"
+        },
+        {
+          "word": "3D",
+          "guess": "WASSAIL"
+        },
+        {
+          "word": "7A",
+          "guess": "SUN"
+        },
+        {
+          "word": "2D",
+          "guess": "SPINNING"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LESTAT"
+        },
+        {
+          "word": "2D",
+          "guess": "WASHILLA"
+        },
+        {
+          "word": "3D",
+          "guess": "WASSAIL"
+        },
+        {
+          "word": "7A",
+          "guess": "LEO"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SPINNING"
+        },
+        {
+          "word": "3D",
+          "guess": "WASSAIL"
+        },
+        {
+          "word": "4A",
+          "guess": "LITIGANTS"
+        },
+        {
+          "word": "7A",
+          "guess": "LEO"
+        },
+        {
+          "word": "6A",
+          "guess": "TUPAC"
+        },
+        {
+          "word": "5D",
+          "guess": "COLE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

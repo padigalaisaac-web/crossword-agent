@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#VOCALIST",
+    "#######E#",
+    "####KHARB",
+    "T###E##B#",
+    "ANTHROPIC",
+    "T#O#R##A#",
+    "A#V####N#",
+    "#GENOME##",
+    "##Y######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "VOCALIST",
+      "clue": "Singer Ali Sethi, co-creator of the acclaimed global album Room Jhoom",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 best global albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/23/the-10-best-global-albums-of-2026",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "SERBIAN",
+      "clue": "Former central bank governor nominated for national leadership",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Serbian central bank governor nominated as prime minister; BofA increases cyber defence spending by $200mn",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95TDh6U3NydXoyOHJSVjFYUy1QM3h3ZjJyT29SWEZBRGN6RXVCcHpRODFEUFlYM3BGdE95dVZCeTI4OWlMNEpPQWxUbkVOSHY3QWt3THlRcTB1eHVEN1phUVlXaDY5NXVFb21oNmZ3eXZMdjRUUVhtWEhn?oc=5",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "KHARB",
+      "clue": "Badminton player advancing to senior national finals",
+      "topic": "sports",
+      "source": {
+        "title": "Anmol Kharb beats Malvika Bansod to enter Senior National Badminton Championships finals",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVXRSUEUydUlqX0J6OEZIbHdSYUpmNS00LWZnZlFybF9DRzRWNjRickxfTzB5SzYwenp2aHRBYUQ4WURuQ0F0QUZVcTVWdkh4SHk3SjVoWDhLRlJxazh1Q3V5ODFMRWV5M1BrUDdaay1TUV9kLTNla1VQenhxcERkRlRGakRxTkxVOXFvbkNXeTNoY1lnZW1Cc1RTTkxRX0I4SmhqXzhoWHRSRldKdVZ6VUE2TllWZnBzU2tFa1pvTnAtNHZmbHU0UFZUZ1JpWWVyaDl0UmJCc9IB3gFBVV95cUxNMnBoM0dxTEJUTnk0VTktZm8xZGFEMVFGSkt4M0NaYWhZZ1JpLTlBWmZOYllJV3JsZXd2Z1lKRzBoZEotU3hGT0ljdllxYlVkMDR4RFBtRmVCMGI4eXg2cmFqZXR2LWxIcTFJQ1l3N3BZM0FHRlVOeEFNN0FxdnpySzlKaWV6cHZPVGlYWnM3TkF6MlF2a1VFU2s5cXYyTEN5amxOdGFwUnBNVGRYU2x1RGhwNTg1VUtkTUYtb1ZocTZ3N3J2Ul9ET185YU1McDJrcXU2THdMV2ZQQTNUdnc?oc=5",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "KERR",
+      "clue": "Chelsea women's football legend who made a surprise return",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "TATA",
+      "clue": "Major conglomerate betting heavily on manufacturing and new technologies",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Group bets on manufacturing, AI, and technology to build future-ready businesses: Chandrasekaran",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcl95blpleldXdVVaNDZ1Tl9xVkU1cVhXLVNjaFktclhoRGZuazk0eTBweEFUS0ExOWs0QVlOTG1weDIxRDVUbzc4cHdkSVF5Yjh4cG9tVS1lcHotcU5BQk1lVFlXQzBNcjBiWjYwcG13RGdFVzZrcVEydDZiR21pbHhaWHkyRWNFdmhXZjRuTm1hRjV4enhhTDZITUhDY3h6bUE0ekZ5RUlSeldueGNETmdPZkdiUWpNeVRnUEVoejhkVlZ3NG01eHllWnFCcVVCcTkxSGczbmtLQ0ZEUFo5MzB30gHvAUFVX3lxTE9Hd0g5NXd3TThlNlJHTm1zRFRqZHd5M0swSDJUNGVXZ3hPT0xkWGc2UGtlaHM3UHplTE9GbzNDclBJUG53eGxJeVBRWlROSWRVcnhNSlZrdzd6eHZnWFpqd2RsM0lCdUtyTW1ic0Z5RHd3WkZmZnYzUWpwYXNOeHE1aE5SUjJrUVY5WG5wRG8xS1hxOVl6R1plVHRDN0xHd2R0Wm5UMkZPNkNpakNzVV9pS2d1dXZNMkJBVUdHUHZjT3RYemllNGZGVE1KTFRFbW0tbV9CUlZnMGtnUE9PUlBCVEdleFExcXdTZ3ZWNmpR?oc=5",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ANTHROPIC",
+      "clue": "Artificial intelligence lab whose safety controls faced internal testing scrutiny",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+        "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "TOVEY",
+      "clue": "Actor praised for his thrilling control-room performance",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best theatre, comedy and dance of 2026",
+        "url": "https://www.theguardian.com/stage/2026/dec/23/the-best-theatre-comedy-and-dance-of-2026",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "GENOME",
+      "clue": "Genetic instruction set that earned mistletoe a world record",
+      "topic": "other",
+      "source": {
+        "title": "Mistletoe claims world record for its super-sized genome",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KERR"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "5A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "3A",
+          "guess": "KHARB"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "GENOME"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALISETHI"
+        },
+        {
+          "word": "3D",
+          "guess": "KERR"
+        },
+        {
+          "word": "3A",
+          "guess": "KHARB"
+        },
+        {
+          "word": "5A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "6D",
+          "guess": "TOVEY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "GENOME"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "JORGOVIC"
+        },
+        {
+          "word": "5A",
+          "guess": "ANTHROPIC"
+        },
+        {
+          "word": "4D",
+          "guess": "TATA"
+        },
+        {
+          "word": "3D",
+          "guess": "KERR"
+        },
+        {
+          "word": "3A",
+          "guess": "KARHB"
+        },
+        {
+          "word": "7A",
+          "guess": "GENOME"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

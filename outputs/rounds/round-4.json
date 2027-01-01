@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-26",
+  "grid": [
+    "######E##",
+    "FOOTFALL#",
+    "######B##",
+    "SAVANNAH#",
+    "A###V##U#",
+    "TENNIS#L#",
+    "U###D##L#",
+    "R###I####",
+    "N#EBAY###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "ELBA",
+      "clue": "Actor presenting the documentary about the King's Trust",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "FOOTFALL",
+      "clue": "Metric that dropped 11% year on year for Boxing Day sales",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Boxing Day sales footfall down 11% year on year",
+        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SAVANNAH",
+      "clue": "Georgia city that is home to an architectural museum of Spanish moss",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It was 1am in Savannah, Georgia – it was almost as if the rose were greeting me’: Ava Wick’s best phone picture",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/26/ava-wick-best-phone-picture-savannah-georgia",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "SATURN",
+      "clue": "Ringed planet viewed through a massive Scottish Highlands telescope",
+      "topic": "other",
+      "source": {
+        "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "NVIDIA",
+      "clue": "GPU maker associated with a compact 8GB reasoning model run",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops",
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "HULL",
+      "clue": "Only club besides Newcastle to win two straight games before December",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+        "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "TENNIS",
+      "clue": "Exhibition sport featured in the Six Kings Slam bracket",
+      "topic": "sports",
+      "source": {
+        "title": "Six Kings Slam 2026 Bracket, Schedule, Prize Money and More for Tennis Exhibition",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX1o5TWhWdlR2VkszeTk5VzBBc2tYRko2aXdXN1VwZXNPVGRGQ2M1T1JlNzQtSGZ6S3lSRWhYNl9DYWhRRVRrRGd5YURFVWRvWHc0N08zUHZ4Mk1GaHVHZmk0MmliTWl5UWoyNWNGVG1vTVhyeWREVTU1c0pHSGNCMTA2VXUwM1gta0p0Y2huTFI5WVBTdUJoTEtJU0ZRa3NUbGo4b0MtUXp3T1Vza1JuOTEtejlHU1Q1S3ZwRA?oc=5",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "EBAY",
+      "clue": "Online platform suggested for selling unwanted Christmas presents",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+        "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "5D",
+          "guess": "HULL"
+        },
+        {
+          "word": "2A",
+          "guess": "FOOTFALL"
+        },
+        {
+          "word": "7A",
+          "guess": "EBAY"
+        },
+        {
+          "word": "6A",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "1D",
+          "guess": "IDRI"
+        },
+        {
+          "word": "3D",
+          "guess": "SATURN"
+        },
+        {
+          "word": "3A",
+          "guess": "SAVANNAH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ELBA"
+        },
+        {
+          "word": "3A",
+          "guess": "SAVANNAH"
+        },
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "2A",
+          "guess": "FOOTFALL"
+        },
+        {
+          "word": "6A",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "7A",
+          "guess": "EBAY"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "SATURN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "7A",
+          "guess": "EBAY"
+        },
+        {
+          "word": "2A",
+          "guess": "FOOTFALL"
+        },
+        {
+          "word": "6A",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "1D",
+          "guess": "IDDR"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "SATURN"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

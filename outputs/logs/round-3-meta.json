@@ -1,0 +1,76 @@
+{
+  "policy_version": 2,
+  "candidate_pool_size": 28,
+  "retries": 0,
+  "grid_meta": {
+    "valid_layouts_evaluated": 12,
+    "best_layout_score": 23.6,
+    "crossings": 8,
+    "topic_counts": {
+      "sports": 2,
+      "entertainment": 2,
+      "current_affairs": 3,
+      "other": 1
+    },
+    "headline_answer_count": 3,
+    "proper_noun_count": 4
+  },
+  "word_metadata": {
+    "1A": {
+      "topic": "sports",
+      "length": 6,
+      "is_headline_answer": false,
+      "is_proper_noun": true,
+      "difficulty": "medium"
+    },
+    "1D": {
+      "topic": "current_affairs",
+      "length": 7,
+      "is_headline_answer": true,
+      "is_proper_noun": false,
+      "difficulty": "easy"
+    },
+    "2D": {
+      "topic": "current_affairs",
+      "length": 4,
+      "is_headline_answer": false,
+      "is_proper_noun": true,
+      "difficulty": "medium"
+    },
+    "3A": {
+      "topic": "sports",
+      "length": 6,
+      "is_headline_answer": false,
+      "is_proper_noun": false,
+      "difficulty": "easy"
+    },
+    "4D": {
+      "topic": "entertainment",
+      "length": 7,
+      "is_headline_answer": false,
+      "is_proper_noun": true,
+      "difficulty": "easy"
+    },
+    "5A": {
+      "topic": "current_affairs",
+      "length": 4,
+      "is_headline_answer": true,
+      "is_proper_noun": true,
+      "difficulty": "easy"
+    },
+    "6A": {
+      "topic": "other",
+      "length": 5,
+      "is_headline_answer": true,
+      "is_proper_noun": false,
+      "difficulty": "medium"
+    },
+    "7A": {
+      "topic": "entertainment",
+      "length": 7,
+      "is_headline_answer": false,
+      "is_proper_noun": false,
+      "difficulty": "medium"
+    }
+  }
+}

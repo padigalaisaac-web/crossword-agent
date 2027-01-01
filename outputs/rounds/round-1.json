@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#SNOOKER#",
+    "#T#######",
+    "PALLADIUM",
+    "#R###U##O",
+    "#SPAIN##N",
+    "#H###E##B",
+    "WISSA###I",
+    "#P######O",
+    "##HERBERT"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "SNOOKER",
+      "clue": "Cue sport with a name absent from current text",
+      "topic": "entertainment",
+      "source": {
+        "title": "Private Jones review: star sniper sets his sights on Nurse Gwenolyn in a stirring trench warfare musical",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/private-jones-star-sniper-nurse-gwenolyn-bsl",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "STARSHIP",
+      "clue": "SpaceX rocket recovered via an unprecedented double launch catch",
+      "topic": "other",
+      "source": {
+        "title": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
+        "url": "https://www.theguardian.com/science/video/2026/dec/22/spacex-recovers-starship-rocket-completing-a-double-catch-for-the-first-time-video",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PALLADIUM",
+      "clue": "London venue hosting a star-studded festive panto production",
+      "topic": "entertainment",
+      "source": {
+        "title": "French and Saunders, reunited after 17 years, playing Cinderella’s ultra-lewd ugly sisters? Oh yes it is!",
+        "url": "https://www.theguardian.com/stage/2026/dec/22/cinderella-london-palladium-review-french-and-saunders",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "DUNE",
+      "clue": "Sci-fi epic warning about artificial intelligence",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+        "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "MONBIOT",
+      "clue": "Guardian columnist seeking a tour of poultry farming barns",
+      "topic": "other",
+      "source": {
+        "title": "Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we? | George Monbiot",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SPAIN",
+      "clue": "Nation whose Supreme Court upheld a sports conviction",
+      "topic": "sports",
+      "source": {
+        "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+        "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "WISSA",
+      "clue": "Forward who picked up a costly fifth yellow card for exuberant celebration",
+      "topic": "sports",
+      "source": {
+        "title": "Which Premier League players are close to yellow-card suspensions?",
+        "url": "https://www.bbc.co.uk/sport/articles/cr3wj7wg35pxo",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HERBERT",
+      "clue": "Visionary author behind the sci-fi universe of Dune",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dune is a warning about the dangers of artificial intelligence. We must pay attention",
+        "url": "https://www.theguardian.com/film/2026/dec/22/dune-warning-artificial-intelligence-we-must-pay-attention",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "3D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "7A",
+          "guess": "HERBERT"
+        },
+        {
+          "word": "6A",
+          "guess": "WISSA"
+        },
+        {
+          "word": "4D",
+          "guess": "MONBIOT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HERBERT"
+        },
+        {
+          "word": "3D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "2A",
+          "guess": "PALLADIUM"
+        },
+        {
+          "word": "4D",
+          "guess": "MONBIOT"
+        },
+        {
+          "word": "1D",
+          "guess": "STARSHIP"
+        },
+        {
+          "word": "5A",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DUNE"
+        },
+        {
+          "word": "1D",
+          "guess": "STARSHIP"
+        },
+        {
+          "word": "5A",
+          "guess": "SPAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "FRANKHERBERT"
+        },
+        {
+          "word": "4D",
+          "guess": "MONBIOT"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": "SNOOKER"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

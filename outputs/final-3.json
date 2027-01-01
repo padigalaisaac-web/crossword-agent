@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##SHAME#G",
+    "######V#O",
+    "####G#E#O",
+    "K##MADRID",
+    "E###B#T#S",
+    "R###R#O##",
+    "I##MINNIE",
+    "N###E####",
+    "GOOGLE###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "SHAME",
+      "clue": "Makenna Goodman novel reviewed as a profound portrait",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Shame by Makenna Goodman review – a profound portrait of a woman’s inner life",
+        "url": "https://www.theguardian.com/books/2026/dec/31/the-shame-by-makenna-goodman-review-a-profound-portrait-of-a-womans-inner-life",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "EVERTON",
+      "clue": "Club opening talks with Espanyol striker Fernandez",
+      "topic": "sports",
+      "source": {
+        "title": "Everton to open talks with Espanyol striker Fernandez",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GOODS",
+      "clue": "Book lovers leaving reading tracker platform",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+        "url": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "GABRIEL",
+      "clue": "Teen forward agreeing to join Real Madrid",
+      "topic": "sports",
+      "source": {
+        "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "KERING",
+      "clue": "Gucci parent company facing backlash after boss gaffe",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+        "url": "https://www.bbc.co.uk/news/articles/cvj66889373do",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 4,
+      "answer": "MADRID",
+      "clue": "Real destination for a young football signing",
+      "topic": "sports",
+      "source": {
+        "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "MINNIE",
+      "clue": "Driver starring in heist thriller The Day",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GOOGLE",
+      "clue": "Tech giant treating consent as a speed bump in AI race",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+        "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "6A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "4D",
+          "guess": "GABRIEL"
+        },
+        {
+          "word": "8A",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "7A",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "1A",
+          "guess": "SHAME"
+        },
+        {
+          "word": "3D",
+          "guess": "GOODREADS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "3D",
+          "guess": "GOODREADS"
+        },
+        {
+          "word": "1A",
+          "guess": "SHAME"
+        },
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "8A",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "6A",
+          "guess": "MADRID"
+        },
+        {
+          "word": "4D",
+          "guess": "ENDRICK"
+        },
+        {
+          "word": "5D",
+          "guess": "KERING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "KERING"
+        },
+        {
+          "word": "8A",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "3D",
+          "guess": "GOODREADS"
+        },
+        {
+          "word": "7A",
+          "guess": "MINNIE"
+        },
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "1A",
+          "guess": "SHAME"
+        },
+        {
+          "word": "4D",
+          "guess": "GABRIEL"
+        },
+        {
+          "word": "6A",
+          "guess": "MADRID"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

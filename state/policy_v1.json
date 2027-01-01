@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "description": "Refined policy maintaining balanced persona targets with improved grid connectivity.",
+  "topic_targets": {
+    "sports": 2,
+    "entertainment": 2,
+    "current_affairs": 3,
+    "other": 1
+  },
+  "difficulty_by_topic": {
+    "sports": "medium",
+    "entertainment": "medium",
+    "current_affairs": "medium",
+    "other": "medium"
+  },
+  "word_length_range": [
+    4,
+    8
+  ],
+  "preferred_word_length": 6,
+  "headline_answer_ratio": 0.5,
+  "proper_noun_allowed": true,
+  "max_proper_nouns": 3,
+  "clue_style": "Standard news crossword clue; concise factual phrasing referencing the day's story without stating the answer.",
+  "clue_max_words": 12,
+  "clue_rules": [
+    "Every answer must come directly from an article published on news_date.",
+    "Use concise, natural crossword clues with no direct occurrence of the answer word or obvious stem."
+  ],
+  "grid_preferences": {
+    "min_crossings_target": 8,
+    "prefer_early_accessible_clues": true,
+    "early_slot_topics": [
+      "current_affairs",
+      "sports"
+    ]
+  },
+  "change_summary": "Adjusted topic distribution to favor current affairs and increased grid crossings target to 8."
+}
