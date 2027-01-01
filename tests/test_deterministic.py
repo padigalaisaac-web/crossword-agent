@@ -10,8 +10,13 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from check_puzzle import check as checker_validate
-from src.creator import _answer_leaks_in_clue, _clue_fails_editorial_check
+from src.creator import (
+    _answer_grounded_in_article,
+    _answer_leaks_in_clue,
+    _clue_fails_editorial_check,
+)
 from src.grid_builder import build_crossword
+from src.news_fetcher import format_news_for_persona
 from src.schema import CandidateWord, Policy, normalize_policy_dict
 
 
@@ -138,6 +143,59 @@ def test_editorial_guardrails() -> None:
     assert not ({"SNAP", "SNAPCHAT"} <= answers)
 
 
+def test_source_grounding_check() -> None:
+    art = {
+        "title": "Why book lovers are leaving Goodreads",
+        "summary": "Readers seek alternatives to Goodreads.",
+        "body": "Many book lovers are switching platforms away from Goodreads.",
+    }
+    assert _answer_grounded_in_article("GOODREADS", art) is True
+    assert _answer_grounded_in_article("GOODS", art) is False
+    assert _answer_grounded_in_article("BAMBOO", art) is False
+
+
+def test_persona_visibility_and_no_truncation() -> None:
+    long_body = ("Full article paragraph text. " * 90) + "UNIQUE_END_MARKER_12345"
+    bundle = {
+        "news_date": "2027-01-01",
+        "articles": [
+            {
+                "topic": "sports",
+                "title": "Cricket match headline",
+                "summary": "Short cricket summary",
+                "body": long_body,
+                "has_full_text": True,
+            },
+            {
+                "topic": "sports",
+                "title": "Unavailable full-text sports item",
+                "summary": "Brief sports teaser only",
+                "body": "Brief sports teaser only",
+                "has_full_text": False,
+            },
+            {
+                "topic": "entertainment",
+                "title": "Film premiere headline",
+                "summary": "SECRET_ENT_SUMMARY",
+                "body": "SECRET_ENT_BODY",
+                "has_full_text": True,
+            },
+        ],
+    }
+    out = format_news_for_persona(bundle, ("sports",))
+    # Complete article text preserved without 1200-char truncation.
+    assert "UNIQUE_END_MARKER_12345" in out
+    # Unavailable full text is separated, NOT mislabeled under FULL ARTICLES.
+    full_section, rest = out.split("=== SUMMARY ONLY", 1)
+    assert "Cricket match headline" in full_section
+    assert "Unavailable full-text sports item" not in full_section
+    assert "Brief sports teaser only" in rest
+    # Non-specialty topic strictly exposes headline only.
+    assert "Film premiere headline" in rest
+    assert "SECRET_ENT_SUMMARY" not in out
+    assert "SECRET_ENT_BODY" not in out
+
+
 def test_policy_normalization() -> None:
     bad = {
         "description": "drift test",
@@ -165,5 +223,7 @@ if __name__ == "__main__":
     test_grid_builder_passes_checker()
     test_clue_leak_matches_checker()
     test_editorial_guardrails()
+    test_source_grounding_check()
+    test_persona_visibility_and_no_truncation()
     test_policy_normalization()
     print("ALL DETERMINISTIC TESTS PASSED")

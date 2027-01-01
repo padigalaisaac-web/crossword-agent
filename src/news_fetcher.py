@@ -28,7 +28,8 @@ from src.config import NEWS_CACHE_DIR, VALID_TOPICS, ensure_dirs
 
 USER_AGENT = "python-requests/2.32.0"
 REQUEST_TIMEOUT = 15
-MAX_BODY_CHARS = 3500
+# Safety ceiling only (preserves complete accessible Guardian/BBC articles without arbitrary truncation).
+MAX_BODY_CHARS = 25000
 
 GUARDIAN_FEEDS: dict[str, list[str]] = {
     "sports": [
@@ -88,6 +89,7 @@ SKIP_TITLE_SUBSTRINGS = (
     "sudoku",
     "wordwheel",
     "guardian quiz",
+    "sports quiz",
     "corrections and clarifications",
     "letters:",
     "live:",
@@ -366,16 +368,17 @@ def fetch_news_for_date(
     return bundle
 
 
-def format_news_for_creator(bundle: dict[str, Any], max_body_chars: int = 700) -> str:
+def format_news_for_creator(bundle: dict[str, Any], max_body_chars: int = 2500) -> str:
     """Render full news bundle for the creator agent."""
     lines = [f"NEWS DATE: {bundle['news_date']}", ""]
     for art in bundle["articles"]:
         body = (art.get("body") or art.get("summary") or "").strip()
-        if len(body) > max_body_chars:
+        if max_body_chars and len(body) > max_body_chars:
             body = body[:max_body_chars].rsplit(" ", 1)[0] + "..."
+        availability = "full_article" if art.get("has_full_text") else "summary_only"
         lines.extend(
             [
-                f"[{art['id']}] topic={art['topic']} | published_date={art['published_date']} | section={art.get('section', '')}",
+                f"[{art['id']}] topic={art['topic']} | published_date={art['published_date']} | section={art.get('section', '')} | text={availability}",
                 f"Title: {art['title']}",
                 f"URL: {art['url']}",
                 f"Body: {body}",
@@ -388,33 +391,52 @@ def format_news_for_creator(bundle: dict[str, Any], max_body_chars: int = 700) -
 def format_news_for_persona(
     bundle: dict[str, Any],
     full_article_topics: tuple[str, ...],
-    max_body_chars: int = 1200,
+    max_body_chars: int | None = None,
 ) -> str:
-    """Render news bundle respecting persona visibility rules.
+    """Render news bundle respecting strict persona visibility rules.
 
-    - Specialty topics: full article text + headline.
-    - All other topics (including 'other'): headline ONLY.
+    - Specialty topics with extracted full text: complete accessible article body + headline.
+    - Specialty topics where full article text could not be fetched: placed in a separate
+      'summary only' section (never mislabeled as full articles).
+    - All other topics (including 'other'): strictly headline ONLY.
     No URLs or article IDs are exposed so clues can't be trivially matched by ID.
     """
     full_lines = ["=== FULL ARTICLES (your areas of interest) ==="]
+    unavailable_lines = [
+        "=== SUMMARY ONLY (your areas of interest; full article text unavailable) ==="
+    ]
     headline_lines = ["=== HEADLINES ONLY (other sections you skimmed) ==="]
 
+    has_unavailable = False
     for art in bundle["articles"]:
         if art["topic"] in full_article_topics:
             body = (art.get("body") or art.get("summary") or "").strip()
-            if len(body) > max_body_chars:
+            if max_body_chars is not None and len(body) > max_body_chars:
                 body = body[:max_body_chars].rsplit(" ", 1)[0] + "..."
-            full_lines.extend(
-                [
-                    f"- [{art['topic']}] {art['title']}",
-                    f"  {body}",
-                    "",
-                ]
-            )
+            if art.get("has_full_text"):
+                full_lines.extend(
+                    [
+                        f"- [{art['topic']}] {art['title']}",
+                        f"  {body}",
+                        "",
+                    ]
+                )
+            else:
+                has_unavailable = True
+                unavailable_lines.extend(
+                    [
+                        f"- [{art['topic']}] {art['title']}",
+                        f"  Summary: {art.get('summary') or body}",
+                        "",
+                    ]
+                )
         else:
             headline_lines.append(f"- [{art['topic']}] {art['title']}")
 
-    return "\n".join(full_lines + [""] + headline_lines)
+    sections = full_lines
+    if has_unavailable:
+        sections = sections + [""] + unavailable_lines
+    return "\n".join(sections + [""] + headline_lines)
 
 
 def _fetch_rss_all_entries(

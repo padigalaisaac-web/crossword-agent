@@ -51,6 +51,18 @@ def _answer_leaks_in_clue(answer: str, clue: str) -> bool:
     return answer.lower() in stripped_clue
 
 
+def _answer_grounded_in_article(answer: str, art: dict[str, Any]) -> bool:
+    """Require the answer to appear as a whole word in the cited article."""
+    haystack = " ".join(
+        [
+            str(art.get("title", "")),
+            str(art.get("summary", "")),
+            str(art.get("body", "")),
+        ]
+    ).lower()
+    return bool(re.search(rf"\b{re.escape(answer.lower())}\b", haystack))
+
+
 def _validate_candidates(
     raw_items: list[dict[str, Any]],
     bundle: dict[str, Any],
@@ -75,7 +87,12 @@ def _validate_candidates(
                 continue
             if not re.fullmatch(r"[A-Z]+", ans) or not (MIN_ANSWER_LEN <= len(ans) <= GRID_SIZE):
                 continue
-            if ans in seen or _answer_leaks_in_clue(ans, clue) or _clue_fails_editorial_check(clue):
+            if (
+                ans in seen
+                or _answer_leaks_in_clue(ans, clue)
+                or _clue_fails_editorial_check(clue)
+                or not _answer_grounded_in_article(ans, art)
+            ):
                 continue
             topic = str(item.get("topic", art["topic"])).strip()
             if topic not in VALID_TOPICS:
